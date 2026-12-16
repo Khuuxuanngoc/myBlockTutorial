@@ -1,0 +1,27 @@
+{
+  "name": "MKEBlock Tutorials",
+  "tutorials": [
+    {
+      "id": "mke-blink-led",
+      "name": {
+        "vi": "Bài 1: Nháy đèn LED tích hợp",
+        "en": "Lesson 1: Blink Built-in LED"
+      },
+      "description": {
+        "vi": "Hướng dẫn làm quen mạch và nạp chương trình nhấp nháy LED đầu tiên.",
+        "en": "Getting started with your board and uploading your first blink program."
+      },
+      "tags": ["arduino", "basic"],
+      "deviceId": "arduinoUno",
+      "image": "images/blink-cover.png",
+      "sampleProjectUrl": "projects/lesson1-blink.ob",
+      "steps": [
+        {
+          "title": { "vi": "Bước 1: Chọn Board", "en": "Step 1: Select Board" },
+          "description": { "vi": "Chọn đúng board và cắm cáp USB.", "en": "Select board and connect USB." },
+          "image": "images/blink-step1.png"
+        }
+      ]
+    }
+  ]
+}
